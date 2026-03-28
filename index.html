@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="./styles.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<title>Uniteen Academy is what you need</title>
+</head>
+
+<body>
+
+<div class="captcha-overlay" id="captchaOverlay">
+  <div class="captcha-box">
+    <label class="captcha-check">
+      <input type="checkbox" id="robotCheck">
+      <span class="captcha-text">I'm not a robot</span>
+    </label>
+
+    <button class="btn" id="captchaContinue" disabled>
+      Continue
+    </button>
+  </div>
+</div>
+
+<div id="siteContent" >
+
+<header>
+<nav class="navbar">
+<div class="logo">Uniteen Academy</div>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#about-section" id="about-link">About</a></li>
+<li><a href="#contact-section" id="contact-link">Contact</a></li>
+<li><a href="./support.html">Support teacher</a></li>
+</ul>
+
+<button class="btn">Join Now</button>
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Build Your Future in IT</h1>
+
+<div class="animated-text">
+<span>Learn Programming</span>
+<span>Become Developer</span>
+<span>Create Your Future</span>
+</div>
+
+<p>Modern IT courses for future developers. Start your journey with Uniteen Academy.</p>
+<button class="main-btn">Start Learning</button>
+</div>
+</section>
+
+<section class="about" id="about-section">
+
+<div data-aos="fade-down" class="purple"><h1>About us</h1></div>
+
+<div class="the_courses">
+
+<h1 data-aos="fade-right">The courses</h1>
+<div data-aos="zoom-in" class="line"></div>
+
+<div class="frontend">
+<h1 data-aos="fade-down">Front end</h1>
+
+<div data-aos="fade-up" data-aos-duration="3000" class="text">
+<p>Uniteen Academy – bu zamonaviy texnologiyalarni o‘rganishni istagan yoshlar uchun mo‘ljallangan ta’lim markazi. Bizning kurslarimiz 9 oy davomida sizni frontend dasturlash bo‘yicha professional darajaga yetkazadi.</p>
+
+<p>Kurs davomida siz quyidagi texnologiyalarni o‘rganasiz:</p>
+
+<ul>
+<li><strong>HTML:</strong> veb-sahifalarni yaratish uchun asosiy belgilash tili.</li>
+<li><strong>CSS:</strong> sahifalaringizni chiroyli va interaktiv qilish uchun.</li>
+<li><strong>JavaScript (JS):</strong> sahifalarga dinamiklik qo‘shish.</li>
+</ul>
+
+<p>Kurs yakunida siz mustaqil veb-sayt yaratishga tayyor bo‘lasiz.</p>
+<p>Uniteen Academy bilan siz texnologiyalar dunyosiga ishonch bilan qadam qo‘yishingiz mumkin!</p>
+</div>
+</div>
+
+<div class="lina" data-aos="zoom-in"></div>
+
+<div class="backend">
+<h1 data-aos="fade-down">Back end</h1>
+
+<div data-aos="fade-up" data-aos-duration="3000" class="text">
+<p>Uniteen Academy – 9 oy davomida sizni backend dasturlash bo‘yicha professional darajaga tayyorlaydi. Backend — bu saytning ichki qismi bo‘lib, ma’lumotlar bazasi, server va foydalanuvchi so‘rovlari bilan ishlaydi.</p>
+
+<p>Kurs davomida siz quyidagi texnologiyalarni o‘rganasiz:</p>
+
+<ul>
+<li><strong>Python</strong></li>
+<li><strong>Django</strong></li>
+<li><strong>Database (SQL)</strong></li>
+<li><strong>API bilan ishlash</strong></li>
+</ul>
+
+<p>Kurs yakunida siz professional backend dasturchi bo‘lasiz.</p>
+<p>Uniteen Academy bilan siz kuchli web tizimlar yaratishni o‘rganasiz!</p>
+</div>
+</div>
+
+</div>
+
+<!-- TEACHERS (UNCHANGED) -->
+<div class="the_teacher">
+<div data-aos="fade-down" class="blue_purple"><h1>Teachers</h1></div>
+
+<div class="teacher-wrapper">
+
+<button class="arrow left">&#10094;</button>
+
+<div class="teacher-slider">
+    <div class="teacher-cards">
+           <!-- Teacher Card 1 -->
+      <div class="academy-card">
+        <div class="card-overlay">
+          <div class="card-content">
+            <h1>Ali Karimov</h1>
+            <p>Frontend Instructor</p>
+            <p>5+ years</p>
+          </div>
+          <div class="card-image" style="background-image:url();"></div>
+          <div class="card-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="card-text">
+          <p>Ali is a Frontend developer with experience in HTML, CSS, and JavaScript. Worked on international projects.</p>
+        </div>
+      </div>
+
+       <!-- Teacher Card 2 -->
+      <div class="academy-card">
+        <div class="card-overlay">
+          <div class="card-content">
+            <h1>Madina Yusufova</h1>
+            <p>Math Teacher</p>
+            <p>8+ years</p>
+          </div>
+          <div class="card-image" style="background-image:url();"></div>
+          <div class="card-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="card-text">
+          <p>Madina specializes in Mathematics and teaches students with a creative approach to problem-solving.</p>
+        </div>
+      </div>
+
+      <!-- Teacher Card 3 -->
+      <div class="academy-card">
+        <div class="card-overlay">
+          <div class="card-content">
+            <h1>Sardor Xasanov</h1>
+            <p>Backend Instructor</p>
+            <p>6+ years</p>
+          </div>
+          <div class="card-image" style="background-image:url();"></div>
+          <div class="card-dots">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="card-text">
+          <p>Sardor is an expert in backend development using Python, Django, and API integration.</p>
+        </div>
+      </div> 
+    </div>
+  </div>
+
+<button class="arrow right">&#10095;</button>
+
+</div>
+</div>
+
+<!-- STUDENTS (UNCHANGED) -->
+<div class="Students">
+<div class="students-title"><h1>Students</h1></div>
+
+<div class="student-card">
+<div class="student-photo"></div>
+<div class="student-info">
+<h2>Ali Valiyev</h2>
+<p>Frontend student</p>
+<p>Created 5 real projects and now working as a junior developer.</p>
+</div>
+</div>
+
+<div class="student-controls">
+<button class="control active"></button>
+<button class="control"></button>
+<button class="control"></button>
+<button class="control"></button>
+<button class="control"></button>
+<button class="control"></button>
+<button class="control"></button>
+<button class="control"></button>
+</div>
+
+</div>
+
+</section>
+</main>
+
+<footer>
+
+<div id="contact-section" data-aos="fade-up" class="contact">
+
+<div class="hollow_purple" data-aos="fade-down"><h1>Contacts</h1></div>
+
+<h2>Our contacts</h2>
+<div data-aos="zoom-in" class="linh"></div>
+
+<div class="big_d">
+
+<div class="left">
+<h4>Agar, siz biz bilan boglanmoqchi bolsangiz, bu siz uchundir!</h4>
+
+<div class="info">
+
+<div class="sons">
+<div class="photo"><img src="./images/phone_purple_pink.png" alt=""></div>
+<div class="tx"><h3>Phone number</h3><h1>+33 703 30 32</h1></div>
+</div>
+
+<div class="sons">
+<div class="photo"><img src="./images/gps_gradient_purple_pink.png" alt=""></div>
+<div class="tx"><h3>Address</h3><h1>78XR+6QR, Tashkent</h1></div>
+</div>
+
+<div class="sons">
+<div class="phota"><img src="./images/email_icon_minimal_gradient_2048.png" alt=""></div>
+<div class="txe"><h3>E-mail address</h3><h1>Uniteen_Academy.com</h1></div>
+</div>
+
+</div>
+</div>
+
+<div class="right">
+
+  <!-- Three main buttons -->
+  <div class="contact-actions">
+    <button class="btn-main" onclick="window.location.href='signin.html'">Sign In</button>
+    <button class="btn-main" onclick="window.location.href='signup.html'">Sign Up</button>
+    <button class="btn-main"onclick="window.location.href='contact.html'" onclick="document.getElementById('contactForm').scrollIntoView({behavior:'smooth'})">
+      Contact With Us
+    </button>
+
+    <!-- Small logout button -->
+    <button class="btn-logout" id="logoutBtn"  onclick="logoutUser()">Log Out</button>
+  </div>
+
+</div>
+
+</div>
+</div>
+
+
+
+<div class="last">
+<h1>Thank you, for your attention!</h1>
+</div>
+
+</footer>
+
+</div>
+
+<div class="scroll-nav">
+<div class="scroll-up">&#9650;</div>
+<div class="scroll-down">&#9660;</div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
